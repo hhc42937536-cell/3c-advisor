@@ -1,46 +1,122 @@
 {
-  "updated_at": "2026-12-07 03:10",
-  "songs": [],
+  "updated_at": "2026-12-08 07:28",
+  "songs": [
+    {
+      "name": "甲乙丙丁Strangers",
+      "artist": "李佳薇",
+      "url": "https://music.apple.com/tw/album/%E7%94%B2%E4%B9%99%E4%B8%99%E4%B8%81strangers/6785801843?i=6785801848"
+    },
+    {
+      "name": "NEON",
+      "artist": "A2O & A2O LITE",
+      "url": "https://music.apple.com/tw/album/neon/6820428726?i=6820428730"
+    },
+    {
+      "name": "BAD",
+      "artist": "ATEEZ",
+      "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926"
+    },
+    {
+      "name": "燕子",
+      "artist": "徐佳瑩",
+      "url": "https://music.apple.com/tw/album/%E7%87%95%E5%AD%90/6835774178?i=6835774183"
+    },
+    {
+      "name": "Love is Blind",
+      "artist": "CODE KUNST & Jung …",
+      "url": "https://music.apple.com/tw/album/love-is-blind/6841269747?i=6841269754"
+    },
+    {
+      "name": "聲音的隱喻",
+      "artist": "徐佳瑩",
+      "url": "https://music.apple.com/tw/album/%E8%81%B2%E9%9F%B3%E7%9A%84%E9%9A%B1%E5%96%BB/6835774178?i=6835774365"
+    },
+    {
+      "name": "You’re Under Arrest",
+      "artist": "ILLIT",
+      "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627"
+    },
+    {
+      "name": "百年好合",
+      "artist": "徐佳瑩",
+      "url": "https://music.apple.com/tw/album/%E7%99%BE%E5%B9%B4%E5%A5%BD%E5%90%88/6835774178?i=6835774366"
+    },
+    {
+      "name": "K21 Cypher: 饒舌歌",
+      "artist": "蛋堡, 國蛋, Miss Ko 葛仲…",
+      "url": "https://music.apple.com/tw/album/k21-cypher-%E9%A5%92%E8%88%8C%E6%AD%8C/6839103264?i=6839103265"
+    },
+    {
+      "name": "Hong Kong (feat. 王菲季候風)",
+      "artist": "The Weeknd",
+      "url": "https://music.apple.com/tw/album/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6829122413?i=6829122414"
+    },
+    {
+      "name": "沒有人像我一樣 (影集《欠妳的那場婚禮》主題曲)",
+      "artist": "宇宙人",
+      "url": "https://music.apple.com/tw/album/%E6%B2%92%E6%9C%89%E4%BA%BA%E5%83%8F%E6%88%91%E4%B8%80%E6%A8%A3-%E5%BD%B1%E9%9B%86-%E6%AC%A0%E5%A6%B3%E7%9A%84%E9%82%A3%E5%A0%B4%E5%A9%9A%E7%A6%AE-%E4%B8%BB%E9%A1%8C%E6%9B%B2/6780772532?i=6780772534"
+    },
+    {
+      "name": "Unspecial",
+      "artist": "TAEYEON",
+      "url": "https://music.apple.com/tw/album/unspecial/6835781570?i=6835781901"
+    },
+    {
+      "name": "GiiiRIP",
+      "artist": "BIGBANG",
+      "url": "https://music.apple.com/tw/album/giiirip/6834436962?i=6834436963"
+    },
+    {
+      "name": "With",
+      "artist": "RESCENE",
+      "url": "https://music.apple.com/tw/album/with/6828335122?i=6828335406"
+    },
+    {
+      "name": "不情之請",
+      "artist": "張惠妹",
+      "url": "https://music.apple.com/tw/album/%E4%B8%8D%E6%83%85%E4%B9%8B%E8%AB%8B/6837211876?i=6837211884"
+    }
+  ],
   "deals": [
     {
-      "title": "分眾 momo 32mo點 限今日使用",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796298075.A.8D4.html",
+      "title": "樂天旅遊折扣碼交機票一樣照砍不誤",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796657856.A.6B7.html",
+      "tag": "討論"
+    },
+    {
+      "title": "台北捷運Go 看片拿點-台北馬拉松交通管制 分階段領3次1點",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796665441.A.A61.html",
       "tag": "情報"
     },
     {
-      "title": "line禮物 1204售完 豬肉滿福堡兌換1後再",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796351786.A.FB2.html",
+      "title": "pchome 100P購物金",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796694750.A.6E0.html",
       "tag": "情報"
     },
     {
-      "title": "LINE Point 4+1",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796358101.A.03B.html",
+      "title": "三商巧福，有「福」有口福",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796697042.A.F28.html",
+      "tag": ""
+    },
+    {
+      "title": "台北捷運go 公館水園區聖誕拿點跟2元門票",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796697941.A.118.html",
       "tag": "情報"
     },
     {
-      "title": "Line 逛逛領劵買美式咖啡$9",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796360627.A.206.html",
+      "title": "Re: [情報] 去哪吃app 寧夏夜市無門檻折500",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796698035.A.AFA.html",
       "tag": "情報"
     },
     {
-      "title": "雲林元長鄉免費採蔥",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796362921.A.260.html",
+      "title": "2026年全台捐血贈品",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1767366026.A.B74.html",
       "tag": "情報"
     },
     {
-      "title": "(已結束)Android App Alpine特價38元 1折",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796375386.A.BAC.html",
-      "tag": "情報"
-    },
-    {
-      "title": "GoShare騎乘金$25",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796379799.A.16E.html",
-      "tag": "情報"
-    },
-    {
-      "title": "i 住家買票券10%回饋",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796393184.A.532.html",
-      "tag": "情報"
+      "title": "贈送集中文",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1790784012.A.E9A.html",
+      "tag": "集中"
     }
   ]
 }
