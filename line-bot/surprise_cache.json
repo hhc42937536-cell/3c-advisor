@@ -1,46 +1,112 @@
 {
-  "updated_at": "2026-12-11 11:27",
-  "songs": [],
+  "updated_at": "2026-12-12 11:45",
+  "songs": [
+    {
+      "name": "甲乙丙丁Strangers",
+      "artist": "李佳薇",
+      "url": "https://music.apple.com/tw/album/%E7%94%B2%E4%B9%99%E4%B8%99%E4%B8%81strangers/6785801843?i=6785801848"
+    },
+    {
+      "name": "NEON",
+      "artist": "A2O & A2O LITE",
+      "url": "https://music.apple.com/tw/album/neon/6820428726?i=6820428730"
+    },
+    {
+      "name": "BAD",
+      "artist": "ATEEZ",
+      "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926"
+    },
+    {
+      "name": "You’re Under Arrest",
+      "artist": "ILLIT",
+      "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627"
+    },
+    {
+      "name": "Love is Blind",
+      "artist": "CODE KUNST & Jung …",
+      "url": "https://music.apple.com/tw/album/love-is-blind/6841269747?i=6841269754"
+    },
+    {
+      "name": "後來的我們",
+      "artist": "A-Lin",
+      "url": "https://music.apple.com/tw/album/%E5%BE%8C%E4%BE%86%E7%9A%84%E6%88%91%E5%80%91/6844465766?i=6844465767"
+    },
+    {
+      "name": "燕子",
+      "artist": "徐佳瑩",
+      "url": "https://music.apple.com/tw/album/%E7%87%95%E5%AD%90/6835774178?i=6835774183"
+    },
+    {
+      "name": "聲音的隱喻",
+      "artist": "徐佳瑩",
+      "url": "https://music.apple.com/tw/album/%E8%81%B2%E9%9F%B3%E7%9A%84%E9%9A%B1%E5%96%BB/6835774178?i=6835774365"
+    },
+    {
+      "name": "沒有人像我一樣 (影集《欠妳的那場婚禮》主題曲)",
+      "artist": "宇宙人",
+      "url": "https://music.apple.com/tw/album/%E6%B2%92%E6%9C%89%E4%BA%BA%E5%83%8F%E6%88%91%E4%B8%80%E6%A8%A3-%E5%BD%B1%E9%9B%86-%E6%AC%A0%E5%A6%B3%E7%9A%84%E9%82%A3%E5%A0%B4%E5%A9%9A%E7%A6%AE-%E4%B8%BB%E9%A1%8C%E6%9B%B2/6780772532?i=6780772534"
+    },
+    {
+      "name": "Hong Kong (feat. 王菲季候風)",
+      "artist": "The Weeknd",
+      "url": "https://music.apple.com/tw/album/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6829122413?i=6829122414"
+    },
+    {
+      "name": "K21 Cypher: 饒舌歌",
+      "artist": "蛋堡, 國蛋, Miss Ko 葛仲…",
+      "url": "https://music.apple.com/tw/album/k21-cypher-%E9%A5%92%E8%88%8C%E6%AD%8C/6839103264?i=6839103265"
+    },
+    {
+      "name": "花見",
+      "artist": "A-Lin",
+      "url": "https://music.apple.com/tw/album/%E8%8A%B1%E8%A6%8B/6836633818?i=6836633819"
+    },
+    {
+      "name": "要去什麼地方",
+      "artist": "田馥甄",
+      "url": "https://music.apple.com/tw/album/%E8%A6%81%E5%8E%BB%E4%BB%80%E9%BA%BC%E5%9C%B0%E6%96%B9/6812635395?i=6812635397"
+    }
+  ],
   "deals": [
     {
-      "title": "LINE購物紅包35",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796867345.A.DEB.html",
+      "title": "台北捷運Go看影片拿一點",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797010610.A.EA9.html",
       "tag": "情報"
     },
     {
-      "title": "網家雙12每日搶8000-1212",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796896445.A.DC2.html",
-      "tag": "集中"
-    },
-    {
-      "title": "LP點數 +1 國健署",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796904858.A.492.html",
+      "title": "IKEA 12/11-12/30  買200以上主餐送兒童餐",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797032080.A.3F1.html",
       "tag": "情報"
     },
     {
-      "title": "必勝客兩大一小比薩$299",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796930167.A.9D7.html",
+      "title": "Honda免費刮刮樂",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797043093.A.577.html",
       "tag": "情報"
     },
     {
-      "title": "板橋耶誕城免費20點 Hami Point",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796958219.A.B67.html",
+      "title": "蝦皮直營 GTA6 1720元",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797054332.A.BE5.html",
       "tag": "情報"
     },
     {
-      "title": "蝦皮12.12優惠整理",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796961474.A.2E2.html",
+      "title": "Timberland 小麥中筒鞋 NT2161",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797054377.A.186.html",
       "tag": "情報"
     },
     {
-      "title": "台新卡【10元變50元】&lt;分眾&gt;",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796964122.A.EEB.html",
+      "title": "双十八木 珍珠紅茶拿鐵買一送一",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797058432.A.D2E.html",
       "tag": "情報"
     },
     {
-      "title": "pchome 哈根達斯迷你杯16杯699",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796964976.A.BBC.html",
+      "title": "12/14-12/20汽、柴油價格維持不調整",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797068293.A.A57.html",
       "tag": "情報"
+    },
+    {
+      "title": "有人成功使用蝦皮1.2折券結帳嗎？",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797074289.A.3BA.html",
+      "tag": "討論"
     }
   ]
 }
