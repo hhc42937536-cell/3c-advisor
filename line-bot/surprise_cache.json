@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 03:09",
+  "updated_at": "2026-12-23 02:01",
   "songs": [
     {
       "name": "甲乙丙丁Strangers",
@@ -10,11 +10,6 @@
       "name": "NEON",
       "artist": "A2O & A2O LITE",
       "url": "https://music.apple.com/tw/album/neon/6820428726?i=6820428730"
-    },
-    {
-      "name": "BAD",
-      "artist": "ATEEZ",
-      "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926"
     },
     {
       "name": "You’re Under Arrest",
@@ -35,6 +30,11 @@
       "name": "K21 Cypher: 饒舌歌",
       "artist": "蛋堡, 國蛋, Miss Ko 葛仲…",
       "url": "https://music.apple.com/tw/album/k21-cypher-%E9%A5%92%E8%88%8C%E6%AD%8C/6839103264?i=6839103265"
+    },
+    {
+      "name": "我很瘋也可以鬧",
+      "artist": "A-Lin",
+      "url": "https://music.apple.com/tw/album/%E6%88%91%E5%BE%88%E7%98%8B%E4%B9%9F%E5%8F%AF%E4%BB%A5%E9%AC%A7/6842391930?i=6842391931"
     }
   ],
   "deals": [
@@ -49,7 +49,7 @@
       "tag": "情報"
     },
     {
-      "title": "加好友免費7-11中熱拿（重複待刪）",
+      "title": "加好友免費7-11中熱拿isharing第二篇",
       "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797824197.A.B5F.html",
       "tag": "情報"
     },
