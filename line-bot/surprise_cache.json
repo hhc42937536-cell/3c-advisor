@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 01:17",
+  "updated_at": "2026-12-28 01:58",
   "songs": [
     {
       "name": "甲乙丙丁Strangers",
@@ -17,17 +17,17 @@
       "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627"
     },
     {
+      "name": "春が灯り - When Spring Glows",
+      "artist": "米津玄師",
+      "url": "https://music.apple.com/tw/album/%E6%98%A5%E3%81%8C%E7%81%AF%E3%82%8A-when-spring-glows/6843904842?i=6843905102"
+    },
+    {
       "name": "Love is Blind",
       "artist": "CODE KUNST & Jung …",
       "url": "https://music.apple.com/tw/album/love-is-blind/6841269747?i=6841269754"
     }
   ],
   "deals": [
-    {
-      "title": "line pay點好康賺line points",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798176620.A.40D.html",
-      "tag": "情報"
-    },
     {
       "title": "1/22 1萬份雞排加珍奶 台北市忠孝東路 延吉街一帶",
       "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798187690.A.D46.html",
@@ -61,6 +61,11 @@
     {
       "title": "LINE 禮物",
       "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798258637.A.0D2.html",
+      "tag": "情報"
+    },
+    {
+      "title": "12/28-1/3汽、柴油價格維持不調整",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798277421.A.8F8.html",
       "tag": "情報"
     }
   ]
