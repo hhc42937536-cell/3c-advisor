@@ -1,11 +1,6 @@
 {
-  "updated_at": "2026-12-28 01:58",
+  "updated_at": "2026-12-29 04:09",
   "songs": [
-    {
-      "name": "甲乙丙丁Strangers",
-      "artist": "李佳薇",
-      "url": "https://music.apple.com/tw/album/%E7%94%B2%E4%B9%99%E4%B8%99%E4%B8%81strangers/6785801843?i=6785801848"
-    },
     {
       "name": "NEON",
       "artist": "A2O & A2O LITE",
@@ -17,56 +12,51 @@
       "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627"
     },
     {
-      "name": "春が灯り - When Spring Glows",
-      "artist": "米津玄師",
-      "url": "https://music.apple.com/tw/album/%E6%98%A5%E3%81%8C%E7%81%AF%E3%82%8A-when-spring-glows/6843904842?i=6843905102"
-    },
-    {
       "name": "Love is Blind",
       "artist": "CODE KUNST & Jung …",
       "url": "https://music.apple.com/tw/album/love-is-blind/6841269747?i=6841269754"
+    },
+    {
+      "name": "春が灯り - When Spring Glows",
+      "artist": "米津玄師",
+      "url": "https://music.apple.com/tw/album/%E6%98%A5%E3%81%8C%E7%81%AF%E3%82%8A-when-spring-glows/6843904842?i=6843905102"
     }
   ],
   "deals": [
     {
-      "title": "1/22 1萬份雞排加珍奶 台北市忠孝東路 延吉街一帶",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798187690.A.D46.html",
+      "title": "爭鮮 豪邁吃飽飽！第8份起通通半價！",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798465169.A.4DA.html",
       "tag": "情報"
     },
     {
-      "title": "小丑牌 Balatro iOS版 特價",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798196340.A.E82.html",
+      "title": "讀墨 魔戒全集(全新修訂版)$149",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798475527.A.61B.html",
       "tag": "情報"
     },
     {
-      "title": "嘉義 肉多多12/26買一送一",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798198328.A.DE9.html",
+      "title": "line禮物 32折15（限送好友）",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798478256.A.EBE.html",
       "tag": "情報"
     },
     {
-      "title": "12月的全家康康5兌換日只到今天",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798212343.A.8AF.html",
-      "tag": "討論"
-    },
-    {
-      "title": "line禮物 把1點放進聖誕襪",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798212383.A.2D0.html",
+      "title": "PChome威克士電動起子機26件組 $588",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798509974.A.8B3.html",
       "tag": "情報"
     },
     {
-      "title": "全家APP 領200折20券~12/27",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798252575.A.871.html",
+      "title": "2026年全台捐血贈品",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1767366026.A.B74.html",
       "tag": "情報"
     },
     {
-      "title": "LINE 禮物",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798258637.A.0D2.html",
-      "tag": "情報"
+      "title": "贈送集中文",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1790784012.A.E9A.html",
+      "tag": "集中"
     },
     {
-      "title": "12/28-1/3汽、柴油價格維持不調整",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798277421.A.8F8.html",
-      "tag": "情報"
+      "title": "未滿1元集點抽獎資訊集中文",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1788194462.A.0A4.html",
+      "tag": "集中"
     }
   ]
 }
