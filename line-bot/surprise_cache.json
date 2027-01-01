@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 02:19",
+  "updated_at": "2027-01-01 02:32",
   "songs": [
     {
       "name": "NEON",
@@ -7,9 +7,34 @@
       "url": "https://music.apple.com/tw/album/neon/6820428726?i=6820428730"
     },
     {
+      "name": "我的煙蒂燒掉你的床",
+      "artist": "阿密特",
+      "url": "https://music.apple.com/tw/album/%E6%88%91%E7%9A%84%E7%85%99%E8%92%82%E7%87%92%E6%8E%89%E4%BD%A0%E7%9A%84%E5%BA%8A/6851257346?i=6851257593"
+    },
+    {
+      "name": "放在我肩上",
+      "artist": "阿密特",
+      "url": "https://music.apple.com/tw/album/%E6%94%BE%E5%9C%A8%E6%88%91%E8%82%A9%E4%B8%8A/6851257805?i=6851257812"
+    },
+    {
+      "name": "木頭人",
+      "artist": "阿密特",
+      "url": "https://music.apple.com/tw/album/%E6%9C%A8%E9%A0%AD%E4%BA%BA/6851257345?i=6851257347"
+    },
+    {
       "name": "You’re Under Arrest",
       "artist": "ILLIT",
       "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627"
+    },
+    {
+      "name": "找",
+      "artist": "阿密特",
+      "url": "https://music.apple.com/tw/album/%E6%89%BE/6851259483?i=6851259484"
+    },
+    {
+      "name": "我不會放棄你",
+      "artist": "阿密特",
+      "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E6%9C%83%E6%94%BE%E6%A3%84%E4%BD%A0/6851259150?i=6851259154"
     },
     {
       "name": "Love is Blind",
@@ -19,43 +44,43 @@
   ],
   "deals": [
     {
-      "title": "爭鮮 豪邁吃飽飽！第8份起通通半價！",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798465169.A.4DA.html",
+      "title": "萊爾富限時/7-11超值/全家康康 12/30~1/5",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798689509.A.650.html",
       "tag": "情報"
     },
     {
-      "title": "讀墨 魔戒全集(全新修訂版)$149",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798475527.A.61B.html",
+      "title": "速邁樂 2027第一季加油優惠",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798698411.A.940.html",
       "tag": "情報"
     },
     {
-      "title": "line禮物 32折15（限送好友）",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798478256.A.EBE.html",
+      "title": "icash Pay週日最好Pay全通路滿額7%",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798699363.A.760.html",
       "tag": "情報"
     },
     {
-      "title": "PChome威克士電動起子機26件組 $588",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798509974.A.8B3.html",
+      "title": "PChome 100P",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798717957.A.501.html",
       "tag": "情報"
     },
     {
-      "title": "Re: [情報] Humble Bundle Choice 年包 82.99鎂",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798529028.A.753.html",
+      "title": "台北捷運go-萬事達跨年",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798731503.A.410.html",
       "tag": "情報"
     },
     {
-      "title": "涮乃葉 （涮之華）台北國泰建北店開",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798534397.A.2A5.html",
+      "title": "food熊貓會員 免費大冰奶",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798736777.A.BEB.html",
       "tag": "情報"
     },
     {
-      "title": "淘寶部分家具免運費",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798540613.A.29A.html",
+      "title": "MOMO 9元電子書 一切都會好轉的：查理的",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798750058.A.941.html",
       "tag": "情報"
     },
     {
-      "title": "Re: [情報] Uber Eats 12月週三自取五折",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798560491.A.6D4.html",
+      "title": "line禮物 12-8新年小確幸",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798770401.A.E26.html",
       "tag": "情報"
     }
   ]
