@@ -1,6 +1,11 @@
 {
-  "updated_at": "2027-01-01 02:32",
+  "updated_at": "2027-01-02 02:30",
   "songs": [
+    {
+      "name": "談日夜",
+      "artist": "阿密特",
+      "url": "https://music.apple.com/tw/album/%E8%AB%87%E6%97%A5%E5%A4%9C/6851257652?i=6851257662"
+    },
     {
       "name": "NEON",
       "artist": "A2O & A2O LITE",
@@ -9,12 +14,17 @@
     {
       "name": "我的煙蒂燒掉你的床",
       "artist": "阿密特",
-      "url": "https://music.apple.com/tw/album/%E6%88%91%E7%9A%84%E7%85%99%E8%92%82%E7%87%92%E6%8E%89%E4%BD%A0%E7%9A%84%E5%BA%8A/6851257346?i=6851257593"
+      "url": "https://music.apple.com/tw/album/%E6%88%91%E7%9A%84%E7%85%99%E8%92%82%E7%87%92%E6%8E%89%E4%BD%A0%E7%9A%84%E5%BA%8A/6851255797?i=6851256217"
     },
     {
       "name": "放在我肩上",
       "artist": "阿密特",
-      "url": "https://music.apple.com/tw/album/%E6%94%BE%E5%9C%A8%E6%88%91%E8%82%A9%E4%B8%8A/6851257805?i=6851257812"
+      "url": "https://music.apple.com/tw/album/%E6%94%BE%E5%9C%A8%E6%88%91%E8%82%A9%E4%B8%8A/6851255797?i=6851256213"
+    },
+    {
+      "name": "裡面",
+      "artist": "阿密特",
+      "url": "https://music.apple.com/tw/album/%E8%A3%A1%E9%9D%A2/6851255797?i=6851256215"
     },
     {
       "name": "木頭人",
@@ -27,19 +37,29 @@
       "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627"
     },
     {
+      "name": "受",
+      "artist": "阿密特",
+      "url": "https://music.apple.com/tw/album/%E5%8F%97/6851259807?i=6851260091"
+    },
+    {
+      "name": "破掉",
+      "artist": "阿密特",
+      "url": "https://music.apple.com/tw/album/%E7%A0%B4%E6%8E%89/6851259717?i=6851259718"
+    },
+    {
       "name": "找",
       "artist": "阿密特",
       "url": "https://music.apple.com/tw/album/%E6%89%BE/6851259483?i=6851259484"
     },
     {
+      "name": "為什麼不敢",
+      "artist": "阿密特",
+      "url": "https://music.apple.com/tw/album/%E7%82%BA%E4%BB%80%E9%BA%BC%E4%B8%8D%E6%95%A2/6851255797?i=6851256225"
+    },
+    {
       "name": "我不會放棄你",
       "artist": "阿密特",
       "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E6%9C%83%E6%94%BE%E6%A3%84%E4%BD%A0/6851259150?i=6851259154"
-    },
-    {
-      "name": "Love is Blind",
-      "artist": "CODE KUNST & Jung …",
-      "url": "https://music.apple.com/tw/album/love-is-blind/6841269747?i=6841269754"
     }
   ],
   "deals": [
@@ -59,7 +79,7 @@
       "tag": "情報"
     },
     {
-      "title": "PChome 100P",
+      "title": "PChome 100P 分眾",
       "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798717957.A.501.html",
       "tag": "情報"
     },
